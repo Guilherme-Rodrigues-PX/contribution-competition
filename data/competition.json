@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-05T18:03:00.220Z",
-  "generatedAt": "2026-12-05T18:03:00.220Z",
+  "updatedAt": "2026-12-06T17:55:19.886Z",
+  "generatedAt": "2026-12-06T17:55:19.886Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-05T18:02:58.177Z"
+    "to": "2026-12-06T17:55:17.630Z"
   },
   "competitors": [
     {
@@ -217,6 +217,10 @@
         {
           "week": "2026-11-29",
           "contributions": 101
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -428,6 +432,10 @@
         {
           "week": "2026-11-29",
           "contributions": 104
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -639,6 +647,10 @@
         {
           "week": "2026-11-29",
           "contributions": 211
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -647,13 +659,13 @@
       "name": "luis-torrano",
       "avatar": "https://avatars.githubusercontent.com/u/281744255?s=200&u=9a91baddcd78642cf50917b9051e9124494660dd&v=4",
       "profile": "https://github.com/luis-torrano",
-      "contributions": 5179,
-      "commits": 5178,
+      "contributions": 5219,
+      "commits": 5218,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 5178,
+      "restrictedContributions": 5218,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -849,7 +861,11 @@
         },
         {
           "week": "2026-11-29",
-          "contributions": 303
+          "contributions": 340
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 3
         }
       ]
     },
@@ -1061,6 +1077,10 @@
         {
           "week": "2026-11-29",
           "contributions": 221
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -1272,6 +1292,10 @@
         {
           "week": "2026-11-29",
           "contributions": 1
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -1483,6 +1507,10 @@
         {
           "week": "2026-11-29",
           "contributions": 88
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -1694,6 +1722,10 @@
         {
           "week": "2026-11-29",
           "contributions": 89
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -1905,6 +1937,10 @@
         {
           "week": "2026-11-29",
           "contributions": 1
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -2116,6 +2152,10 @@
         {
           "week": "2026-11-29",
           "contributions": 47
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -2326,6 +2366,10 @@
         },
         {
           "week": "2026-11-29",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
           "contributions": 0
         }
       ]
@@ -2538,6 +2582,10 @@
         {
           "week": "2026-11-29",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -2749,6 +2797,10 @@
         {
           "week": "2026-11-29",
           "contributions": 10
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -2959,6 +3011,10 @@
         },
         {
           "week": "2026-11-29",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
           "contributions": 0
         }
       ]
@@ -3171,6 +3227,10 @@
         {
           "week": "2026-11-29",
           "contributions": 55
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -3382,6 +3442,10 @@
         {
           "week": "2026-11-29",
           "contributions": 1
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -3593,6 +3657,10 @@
         {
           "week": "2026-11-29",
           "contributions": 23
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -3803,6 +3871,10 @@
         },
         {
           "week": "2026-11-29",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
           "contributions": 0
         }
       ]
@@ -4015,6 +4087,10 @@
         {
           "week": "2026-11-29",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
+          "contributions": 0
         }
       ]
     },
@@ -4225,6 +4301,10 @@
         },
         {
           "week": "2026-11-29",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-06",
           "contributions": 0
         }
       ]
