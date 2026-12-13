@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-12T02:30:55.001Z",
-  "generatedAt": "2026-12-12T02:30:55.001Z",
+  "updatedAt": "2026-12-13T01:12:29.771Z",
+  "generatedAt": "2026-12-13T01:12:29.771Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-12T02:30:53.093Z"
+    "to": "2026-12-13T01:12:27.767Z"
   },
   "competitors": [
     {
@@ -221,6 +221,10 @@
         {
           "week": "2026-12-06",
           "contributions": 6
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -436,6 +440,10 @@
         {
           "week": "2026-12-06",
           "contributions": 73
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -651,6 +659,10 @@
         {
           "week": "2026-12-06",
           "contributions": 127
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -659,13 +671,13 @@
       "name": "luis-torrano",
       "avatar": "https://avatars.githubusercontent.com/u/281744255?s=200&u=9a91baddcd78642cf50917b9051e9124494660dd&v=4",
       "profile": "https://github.com/luis-torrano",
-      "contributions": 5485,
-      "commits": 5484,
+      "contributions": 5514,
+      "commits": 5513,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 5484,
+      "restrictedContributions": 5513,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -865,7 +877,11 @@
         },
         {
           "week": "2026-12-06",
-          "contributions": 269
+          "contributions": 296
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 2
         }
       ]
     },
@@ -874,13 +890,13 @@
       "name": "px-paiola",
       "avatar": "https://avatars.githubusercontent.com/u/241786967?s=200&v=4",
       "profile": "https://github.com/px-paiola",
-      "contributions": 4897,
-      "commits": 4897,
+      "contributions": 4917,
+      "commits": 4917,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 4897,
+      "restrictedContributions": 4917,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -1080,7 +1096,11 @@
         },
         {
           "week": "2026-12-06",
-          "contributions": 406
+          "contributions": 426
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -1295,6 +1315,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -1511,6 +1535,10 @@
         {
           "week": "2026-12-06",
           "contributions": 76
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -1726,6 +1754,10 @@
         {
           "week": "2026-12-06",
           "contributions": 128
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -1940,6 +1972,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -2156,6 +2192,10 @@
         {
           "week": "2026-12-06",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -2370,6 +2410,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -2586,6 +2630,10 @@
         {
           "week": "2026-12-06",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -2800,6 +2848,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -3016,6 +3068,10 @@
         {
           "week": "2026-12-06",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -3231,6 +3287,10 @@
         {
           "week": "2026-12-06",
           "contributions": 15
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -3445,6 +3505,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -3661,6 +3725,10 @@
         {
           "week": "2026-12-06",
           "contributions": 26
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -3875,6 +3943,10 @@
         },
         {
           "week": "2026-12-06",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
           "contributions": 0
         }
       ]
@@ -4091,6 +4163,10 @@
         {
           "week": "2026-12-06",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     },
@@ -4306,6 +4382,10 @@
         {
           "week": "2026-12-06",
           "contributions": 2
+        },
+        {
+          "week": "2026-12-13",
+          "contributions": 0
         }
       ]
     }
