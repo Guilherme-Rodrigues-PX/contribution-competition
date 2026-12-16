@@ -73,25 +73,35 @@ async function githubGraphql(query, variables, token) {
 
   const payload = await response.json();
   if (payload.errors?.length) {
-    throw new Error(payload.errors.map((error) => error.message).join('; '));
+    const error = new Error(payload.errors.map((item) => item.message).join('; '));
+    error.notFound = payload.errors.every((item) => item.type === 'NOT_FOUND');
+    throw error;
   }
 
   return payload.data;
 }
 
 async function fetchCompetitor(login, range, token) {
-  const data = await githubGraphql(
-    GRAPHQL_QUERY,
-    {
-      login,
-      from: range.from.toISOString(),
-      to: range.to.toISOString()
-    },
-    token
-  );
+  let data;
+  try {
+    data = await githubGraphql(
+      GRAPHQL_QUERY,
+      {
+        login,
+        from: range.from.toISOString(),
+        to: range.to.toISOString()
+      },
+      token
+    );
+  } catch (error) {
+    if (error.notFound) data = { user: null };
+    else throw error;
+  }
 
   if (!data.user) {
-    throw new Error(`Usuario nao encontrado: ${login}`);
+    // Conta excluida/renomeada/suspensa: ignora em vez de derrubar o build inteiro.
+    console.warn(`::warning::Usuario nao encontrado no GitHub, ignorado: ${login}`);
+    return null;
   }
 
   const contributions = data.user.contributionsCollection;
@@ -139,9 +149,13 @@ async function main() {
 
   const config = await loadConfig();
   const range = getDateRange(config.year);
-  const competitors = await Promise.all(
-    config.competitors.map((login) => fetchCompetitor(login, range, token))
-  );
+  const competitors = (
+    await Promise.all(config.competitors.map((login) => fetchCompetitor(login, range, token)))
+  ).filter(Boolean);
+
+  if (competitors.length === 0) {
+    throw new Error('Nenhum competidor encontrado no GitHub.');
+  }
 
   const generatedAt = new Date().toISOString();
 
@@ -185,8 +199,13 @@ async function main() {
 }
 
 async function notifyRankChanges(previousData, newData, webhookUrl) {
+  // Considera so quem continua na competicao, para que a saida de alguem
+  // nao gere falsas "ultrapassagens".
+  const currentUsers = new Set(newData.competitors.map((c) => c.username));
   const previousRanks = new Map(
-    (previousData.competitors || []).map((c, i) => [c.username, i + 1])
+    (previousData.competitors || [])
+      .filter((c) => currentUsers.has(c.username))
+      .map((c, i) => [c.username, i + 1])
   );
 
   const messages = [];
