@@ -1864,16 +1864,130 @@ function createAirTraffic(scene, count) {
   };
 }
 
+// ---------------- Predio pegando fogo (quem abandonou o barco) ----------------
+
+const DEPARTED_ACCENT = "#ff5a1f";
+
+function charStyleConfig(config) {
+  return {
+    ...config,
+    palette: ["#ff6a1a", "#ff9a3c", "#ffcc55"],
+    wallColor: "#17110f",
+    windowOff: "#0b0807",
+    crownColor: "#241914",
+    emissiveScale: (config.emissiveScale || 0.2) * 0.8
+  };
+}
+
+function createBuildingFire({ seed, height, baseWidth, baseDepth, topY, topWidth, topDepth }) {
+  const random = createRandom(seed + 777);
+  const group = new THREE.Group();
+  const flames = [];
+  const smoke = [];
+
+  const outerMaterial = () => new THREE.MeshBasicMaterial({
+    color: 0xff4d00,
+    transparent: true,
+    opacity: 0.85,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false
+  });
+  const innerMaterial = () => new THREE.MeshBasicMaterial({
+    color: 0xffd24a,
+    transparent: true,
+    opacity: 0.95,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false
+  });
+
+  function addFlame(x, y, z, size) {
+    const flame = new THREE.Group();
+    const outer = new THREE.Mesh(new THREE.ConeGeometry(size, size * 3.2, 8), outerMaterial());
+    const inner = new THREE.Mesh(new THREE.ConeGeometry(size * 0.55, size * 2, 8), innerMaterial());
+    outer.position.y = size * 1.6;
+    inner.position.y = size;
+    flame.add(outer, inner);
+    flame.position.set(x, y, z);
+    group.add(flame);
+    flames.push({ flame, outer, inner, phase: random() * Math.PI * 2, speed: 7 + random() * 6 });
+  }
+
+  // Labaredas no telhado
+  const roofFlames = 7;
+  for (let i = 0; i < roofFlames; i += 1) {
+    const x = (random() - 0.5) * topWidth * 0.8;
+    const z = (random() - 0.5) * topDepth * 0.8;
+    addFlame(x, topY, z, 7 + random() * 7);
+  }
+
+  // Fogo saindo pelas janelas (frente e lateral)
+  const widthAt = (y, base, top) => base + (top - base) * Math.min(1, y / height);
+  for (let i = 0; i < 6; i += 1) {
+    const y = height * (0.2 + random() * 0.65);
+    const front = i % 2 === 0;
+    const sign = random() > 0.5 ? 1 : -1;
+    const w = widthAt(y, baseWidth, topWidth);
+    const d = widthAt(y, baseDepth, topDepth);
+    const along = (random() - 0.5) * (front ? w : d) * 0.7;
+    if (front) addFlame(along, y, sign * (d / 2 + 2), 3.5 + random() * 2.5);
+    else addFlame(sign * (w / 2 + 2), y, along, 3.5 + random() * 2.5);
+  }
+
+  // Fumaca subindo
+  for (let i = 0; i < 12; i += 1) {
+    const puff = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(9 + random() * 6, 1),
+      new THREE.MeshBasicMaterial({ color: 0x2f2926, transparent: true, opacity: 0.5, depthWrite: false })
+    );
+    group.add(puff);
+    smoke.push({
+      puff,
+      offset: random(),
+      driftX: (random() - 0.5) * 60,
+      driftZ: (random() - 0.5) * 60,
+      x: (random() - 0.5) * topWidth * 0.5,
+      z: (random() - 0.5) * topDepth * 0.5
+    });
+  }
+
+  const light = new THREE.PointLight(0xff6a20, 3, 260, 0);
+  light.position.set(0, topY + 20, 0);
+  group.add(light);
+
+  const smokeRise = 220;
+  group.userData.update = (elapsed) => {
+    flames.forEach(({ flame, outer, inner, phase, speed }) => {
+      const flicker = Math.sin(elapsed * speed + phase) * 0.5 + Math.sin(elapsed * speed * 1.7 + phase * 2) * 0.25;
+      flame.scale.set(1 + flicker * 0.15, 1 + flicker * 0.45, 1 + flicker * 0.15);
+      flame.rotation.y = elapsed * 0.8 + phase;
+      outer.material.opacity = 0.7 + flicker * 0.2;
+      inner.material.opacity = 0.85 + flicker * 0.15;
+    });
+
+    smoke.forEach(({ puff, offset, driftX, driftZ, x, z }) => {
+      const t = (elapsed * 0.12 + offset) % 1;
+      puff.position.set(x + driftX * t, topY + 25 + t * smokeRise, z + driftZ * t);
+      puff.scale.setScalar(0.6 + t * 2.2);
+      puff.material.opacity = 0.5 * (1 - t);
+    });
+
+    light.intensity = 2.6 + Math.sin(elapsed * 11) * 0.6 + Math.sin(elapsed * 23) * 0.3;
+  };
+
+  return group;
+}
+
 function createMainTower(competitor, options) {
   const {
     position,
     isLeader,
     commitRatio,
     color,
-    accent,
     towerStyle
   } = options;
 
+  const departed = Boolean(competitor.departed);
+  const accent = departed ? DEPARTED_ACCENT : options.accent;
   const seed = hashString(competitor.username);
   const group = new THREE.Group();
   group.position.copy(position);
@@ -1973,8 +2087,16 @@ function createMainTower(competitor, options) {
     topDepth = baseDepth;
     apexY = height + crownHeight * 3.05;
   } else {
-    const config = getStyleConfig(style, color, accent);
-    const materials = createStyledMaterials(seed, floors, columns, litRatio, accent, config);
+    const baseConfig = getStyleConfig(style, color, accent);
+    const config = departed ? charStyleConfig(baseConfig) : baseConfig;
+    const materials = createStyledMaterials(
+      seed,
+      floors,
+      columns,
+      departed ? Math.min(litRatio, 0.35) : litRatio,
+      accent,
+      config
+    );
     const struct = buildStyledTowerStructure({
       style,
       baseWidth,
@@ -2045,8 +2167,8 @@ function createMainTower(competitor, options) {
   let partyShip = null;
   const label = createLabelSprite(
     competitor.username,
-    `${competitor.commits || 0} commits`,
-    isLeader ? "#ffdd88" : accent
+    departed ? "🔥 abandonou o barco" : `${competitor.commits || 0} commits`,
+    isLeader && !departed ? "#ffdd88" : accent
   );
   label.position.set(0, labelBaseY, 0);
   group.add(label);
@@ -2179,8 +2301,15 @@ function createMainTower(competitor, options) {
     group.add(partyShip);
   }
 
+  let fire = null;
+  if (departed) {
+    fire = createBuildingFire({ seed, height, baseWidth, baseDepth, topY, topWidth, topDepth });
+    group.add(fire);
+  }
+
   group.userData = {
     competitor,
+    fire,
     body: bodies[0],
     bodies,
     style,
@@ -3205,6 +3334,11 @@ export function createCityScene(container, competition, { onSelect } = {}) {
         if (lightDots) {
           lightDots.rotation.y -= 0.06;
         }
+      }
+
+      const fire = tower.userData.fire;
+      if (fire) {
+        fire.userData.update(elapsed);
       }
 
       const label = tower.userData.label;

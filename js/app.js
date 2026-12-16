@@ -76,6 +76,7 @@ function computeStats(competitor, competitors, totalCommits, daysElapsed) {
 
 function computeBadges(competitor, stats, isLeader) {
   const badges = [];
+  if (competitor.departed) badges.push({ label: "🔥 Abandonou o barco", css: "badge--orange" });
   if (isLeader) badges.push({ label: "Líder", css: "badge--gold" });
   if (stats.commits >= 1500) badges.push({ label: "1500+", css: "badge--gold" });
   else if (stats.commits >= 1000) badges.push({ label: "1000+", css: "badge--cyan" });
@@ -131,6 +132,9 @@ function buildSparkline(weekly, color, width = 220, height = 38) {
 
 function winnerCopy(competitor, leader, stats) {
   if (!competitor) return "Clique em um prédio para ver a ficha completa.";
+  if (competitor.departed) {
+    return `Abandonou o barco e deixou o prédio pegando fogo. Os ${formatNumber(stats.commits)} commits ficam de herança pra quem ficou.`;
+  }
   if (competitor.username === leader.username) {
     return `Líder absoluto da skyline com ${formatNumber(stats.commits)} commits. Mantém a média de ${formatNumber(stats.weeklyAvg)} por semana e atingiu pico de ${formatNumber(stats.peakWeek)} numa única semana.`;
   }
@@ -451,7 +455,7 @@ function renderFocusPanel(competitor, leader, stats, color) {
     <div class="focus-header">
       <img class="focus-avatar" src="${competitor.avatar}" alt="${competitor.username}">
       <div>
-        <div class="focus-kicker">${isLeader ? "Prédio do líder" : `Posição #${stats.idx + 1}`}</div>
+        <div class="focus-kicker">${competitor.departed ? `Prédio em chamas · #${stats.idx + 1}` : isLeader ? "Prédio do líder" : `Posição #${stats.idx + 1}`}</div>
         <h3>${competitor.username}</h3>
       </div>
     </div>
@@ -516,13 +520,13 @@ function renderLeaderboard(competitors, selectedUsername, allStats, colors) {
     const rankCls = index < 3 ? `rank-${index + 1}` : "";
 
     return `
-      <button class="leaderboard-row ${rankCls} ${competitor.username === selectedUsername ? "is-active" : ""}"
+      <button class="leaderboard-row ${rankCls} ${competitor.departed ? "is-departed" : ""} ${competitor.username === selectedUsername ? "is-active" : ""}"
               data-username="${competitor.username}"
               style="--row-color: ${color}">
         <div class="leaderboard-rank">${index + 1}</div>
         <img src="${competitor.avatar}" alt="${competitor.username}">
         <div class="lb-name">
-          <strong>${competitor.username}</strong>
+          <strong>${competitor.username}${competitor.departed ? ` <span class="lb-departed" title="Abandonou o barco">🔥 abandonou o barco</span>` : ""}</strong>
           <div class="lb-bar"><div class="lb-bar-fill" style="width: ${barPct.toFixed(1)}%"></div></div>
           <div class="lb-meta">${stats.share.toFixed(1)}% do total · ${index > 0 ? `${formatNumber(stats.gapToNext)} pro #${index}` : "topo"}</div>
         </div>

@@ -149,9 +149,16 @@ async function main() {
 
   const config = await loadConfig();
   const range = getDateRange(config.year);
+  // Quem saiu da empresa continua no ranking, mas com o predio pegando fogo.
+  const departed = new Set((config.departed || []).map((login) => login.toLowerCase()));
   const competitors = (
     await Promise.all(config.competitors.map((login) => fetchCompetitor(login, range, token)))
-  ).filter(Boolean);
+  )
+    .filter(Boolean)
+    .map((competitor) => ({
+      ...competitor,
+      departed: departed.has(competitor.username.toLowerCase())
+    }));
 
   if (competitors.length === 0) {
     throw new Error('Nenhum competidor encontrado no GitHub.');
