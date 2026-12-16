@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-16T19:13:49.455Z",
-  "generatedAt": "2026-12-16T19:13:49.455Z",
+  "updatedAt": "2026-12-16T19:20:08.579Z",
+  "generatedAt": "2026-12-16T19:20:08.579Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-16T19:13:46.335Z"
+    "to": "2026-12-16T19:20:06.600Z"
   },
   "competitors": [
     {
@@ -226,7 +226,8 @@
           "week": "2026-12-13",
           "contributions": 10
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "PXTarda",
@@ -445,7 +446,8 @@
           "week": "2026-12-13",
           "contributions": 67
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "Guilherme-Rodrigues-PX",
@@ -664,7 +666,8 @@
           "week": "2026-12-13",
           "contributions": 20
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "luis-torrano",
@@ -883,7 +886,8 @@
           "week": "2026-12-13",
           "contributions": 139
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "px-paiola",
@@ -1102,7 +1106,8 @@
           "week": "2026-12-13",
           "contributions": 94
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "px-lenara",
@@ -1321,7 +1326,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "ffukuokaPX",
@@ -1540,20 +1546,21 @@
           "week": "2026-12-13",
           "contributions": 28
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "KaioPradoPX",
       "name": "KaioPradoPX",
       "avatar": "https://avatars.githubusercontent.com/u/281741078?s=200&v=4",
       "profile": "https://github.com/KaioPradoPX",
-      "contributions": 3868,
-      "commits": 3867,
+      "contributions": 3873,
+      "commits": 3872,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 3867,
+      "restrictedContributions": 3872,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -1757,9 +1764,10 @@
         },
         {
           "week": "2026-12-13",
-          "contributions": 114
+          "contributions": 119
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "maxsantos-px",
@@ -1978,7 +1986,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "ScarlatoPX",
@@ -2197,7 +2206,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "pedro-romao-px",
@@ -2416,7 +2426,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "theo-tostopx",
@@ -2635,7 +2646,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "meleratiPX",
@@ -2854,7 +2866,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "PXgok",
@@ -3073,20 +3086,21 @@
           "week": "2026-12-13",
           "contributions": 41
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "Robertaguiar28",
       "name": "RobertaguiarPX",
       "avatar": "https://avatars.githubusercontent.com/u/267151034?s=200&u=d4de1704a24f2c2b76ae5125b6553cda439dbf9d&v=4",
       "profile": "https://github.com/Robertaguiar28",
-      "contributions": 452,
-      "commits": 451,
+      "contributions": 455,
+      "commits": 454,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 451,
+      "restrictedContributions": 454,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -3290,9 +3304,10 @@
         },
         {
           "week": "2026-12-13",
-          "contributions": 38
+          "contributions": 41
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "px-giovana",
@@ -3511,7 +3526,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "gabriel-b-ribeiro",
@@ -3730,7 +3746,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": true
     },
     {
       "username": "Carolbariviera",
@@ -3949,7 +3966,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": false
     },
     {
       "username": "pxjoliveira",
@@ -4168,7 +4186,8 @@
           "week": "2026-12-13",
           "contributions": 0
         }
-      ]
+      ],
+      "departed": false
     }
   ]
 }
