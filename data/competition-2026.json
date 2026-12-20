@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-19T15:00:00.795Z",
-  "generatedAt": "2026-12-19T15:00:00.795Z",
+  "updatedAt": "2026-12-20T15:15:54.953Z",
+  "generatedAt": "2026-12-20T15:15:54.953Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-19T14:59:58.903Z"
+    "to": "2026-12-20T15:15:52.905Z"
   },
   "competitors": [
     {
@@ -14,13 +14,13 @@
       "name": "Rafael Fiales",
       "avatar": "https://avatars.githubusercontent.com/u/157250652?s=200&u=5b18f0efb24a278f567845a873690191839a2f71&v=4",
       "profile": "https://github.com/rafaelfiales",
-      "contributions": 10764,
-      "commits": 10764,
+      "contributions": 10780,
+      "commits": 10780,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 10764,
+      "restrictedContributions": 10780,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -224,7 +224,11 @@
         },
         {
           "week": "2026-12-13",
-          "contributions": 14
+          "contributions": 30
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -445,6 +449,10 @@
         {
           "week": "2026-12-13",
           "contributions": 133
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -665,6 +673,10 @@
         {
           "week": "2026-12-13",
           "contributions": 119
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -885,6 +897,10 @@
         {
           "week": "2026-12-13",
           "contributions": 160
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -1105,6 +1121,10 @@
         {
           "week": "2026-12-13",
           "contributions": 102
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -1324,6 +1344,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
@@ -1545,6 +1569,10 @@
         {
           "week": "2026-12-13",
           "contributions": 89
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -1765,6 +1793,10 @@
         {
           "week": "2026-12-13",
           "contributions": 181
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -1984,6 +2016,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
@@ -2205,6 +2241,10 @@
         {
           "week": "2026-12-13",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": true
@@ -2424,6 +2464,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
@@ -2645,6 +2689,10 @@
         {
           "week": "2026-12-13",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": true
@@ -2864,6 +2912,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
@@ -3085,6 +3137,10 @@
         {
           "week": "2026-12-13",
           "contributions": 48
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -3305,6 +3361,10 @@
         {
           "week": "2026-12-13",
           "contributions": 147
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -3524,6 +3584,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
@@ -3745,6 +3809,10 @@
         {
           "week": "2026-12-13",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": true
@@ -3965,6 +4033,10 @@
         {
           "week": "2026-12-13",
           "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
+          "contributions": 0
         }
       ],
       "departed": false
@@ -4184,6 +4256,10 @@
         },
         {
           "week": "2026-12-13",
+          "contributions": 0
+        },
+        {
+          "week": "2026-12-20",
           "contributions": 0
         }
       ],
