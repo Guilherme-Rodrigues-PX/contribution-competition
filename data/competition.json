@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-24T16:32:23.035Z",
-  "generatedAt": "2026-12-24T16:32:23.035Z",
+  "updatedAt": "2026-12-25T16:37:29.496Z",
+  "generatedAt": "2026-12-25T16:37:29.496Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-24T16:32:20.866Z"
+    "to": "2026-12-25T16:37:27.554Z"
   },
   "competitors": [
     {
@@ -14,13 +14,13 @@
       "name": "Rafael Fiales",
       "avatar": "https://avatars.githubusercontent.com/u/157250652?s=200&u=5b18f0efb24a278f567845a873690191839a2f71&v=4",
       "profile": "https://github.com/rafaelfiales",
-      "contributions": 11136,
-      "commits": 11136,
+      "contributions": 11337,
+      "commits": 11337,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 11136,
+      "restrictedContributions": 11337,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -228,7 +228,7 @@
         },
         {
           "week": "2026-12-20",
-          "contributions": 356
+          "contributions": 557
         }
       ],
       "departed": false
@@ -686,13 +686,13 @@
       "name": "luis-torrano",
       "avatar": "https://avatars.githubusercontent.com/u/281744255?s=200&u=9a91baddcd78642cf50917b9051e9124494660dd&v=4",
       "profile": "https://github.com/luis-torrano",
-      "contributions": 5887,
-      "commits": 5886,
+      "contributions": 5890,
+      "commits": 5889,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 5886,
+      "restrictedContributions": 5889,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -900,7 +900,7 @@
         },
         {
           "week": "2026-12-20",
-          "contributions": 173
+          "contributions": 176
         }
       ],
       "departed": false
