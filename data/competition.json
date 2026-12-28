@@ -2,11 +2,11 @@
   "title": "Contribution Competition",
   "subtitle": "Quem vai dominar o GitHub em 2026?",
   "year": 2026,
-  "updatedAt": "2026-12-27T16:15:05.222Z",
-  "generatedAt": "2026-12-27T16:15:05.222Z",
+  "updatedAt": "2026-12-28T20:03:46.095Z",
+  "generatedAt": "2026-12-28T20:03:46.095Z",
   "range": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-27T16:15:03.120Z"
+    "to": "2026-12-28T20:03:44.108Z"
   },
   "competitors": [
     {
@@ -14,13 +14,13 @@
       "name": "Rafael Fiales",
       "avatar": "https://avatars.githubusercontent.com/u/157250652?s=200&u=5b18f0efb24a278f567845a873690191839a2f71&v=4",
       "profile": "https://github.com/rafaelfiales",
-      "contributions": 11508,
-      "commits": 11508,
+      "contributions": 11566,
+      "commits": 11566,
       "publicCommits": 0,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restrictedContributions": 11508,
+      "restrictedContributions": 11566,
       "weeklyHistory": [
         {
           "week": "2026-01-01",
@@ -232,7 +232,7 @@
         },
         {
           "week": "2026-12-27",
-          "contributions": 2
+          "contributions": 60
         }
       ],
       "departed": false
